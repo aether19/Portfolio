@@ -15,6 +15,7 @@ import shreddyImg from "../../imports/Rustic_Flat_Lay_iPhone_15_Pro_Mockup___Gre
 import wondercatImg from "../../imports/Laptop_and_Phone_Desk_Mockup.png";
 import seaGamesImg from "figma:asset/d87944b23f362f0a69082de28adf4e5354ce308b.png";
 import neosysImg from "../../imports/Mockup_26-1.png";
+import neosysArabicImg from "https://cdn.builder.io/api/v1/image/assets%2F256e4933475b4e70b4bdbc906fdb0009%2F39aa6c93cb094b2f997d4fd19706ac4e?format=webp&width=800&height=1200";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 
 interface CaseStudyProps {
@@ -933,7 +934,9 @@ const caseStudies = {
     color: "#DC2626",
 
     intro:
-      "As Product Designer for Neosys, I led the complete redesign of their enterprise platform, focusing on improving user workflows, modernizing the interface, and creating a cohesive design system that would scale across the entire product ecosystem.",
+      "As Product Designer for Neosys, I led the complete redesign of their enterprise platform — a 2010-era legacy system serving thousands of GCC-market users. I rebuilt the design system from scratch, establishing tokens and design patterns that replaced a decade of visual inconsistency. The challenge: modernize without breaking institutional workflows. The result: a cohesive, scalable platform that maintains user familiarity while introducing contemporary interaction patterns and supporting bilingual Arabic-English interfaces.",
+
+    galleryImages: [neosysImg, neosysArabicImg],
 
     challenge: {
       title: "The Challenge",
@@ -1064,9 +1067,19 @@ export function CaseStudy({ projectId }: CaseStudyProps) {
         </motion.div>
       </header>
       <article className="max-w-[1100px] mx-auto px-8">
-        <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.15 }} className="mb-24 rounded-2xl overflow-hidden border border-[var(--hairline)]">
-          <ImageWithFallback src={study.image} alt={study.title} className="w-full h-auto" />
-        </motion.div>
+        {study.galleryImages && study.galleryImages.length > 0 ? (
+          <div className="mb-24 space-y-6">
+            {study.galleryImages.map((img, idx) => (
+              <motion.div key={idx} initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.15 + idx * 0.1 }} className="rounded-2xl overflow-hidden border border-[var(--hairline)]">
+                <ImageWithFallback src={img} alt={`${study.title} - Image ${idx + 1}`} className="w-full h-auto" />
+              </motion.div>
+            ))}
+          </div>
+        ) : (
+          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.15 }} className="mb-24 rounded-2xl overflow-hidden border border-[var(--hairline)]">
+            <ImageWithFallback src={study.image} alt={study.title} className="w-full h-auto" />
+          </motion.div>
+        )}
         <motion.p initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-100px' }} transition={{ duration: 0.8 }} className="text-2xl md:text-3xl text-white/80 leading-snug tracking-tight mb-28 max-w-4xl">{study.intro}</motion.p>
         <Section index="01" label="The problem" title={study.challenge.title} accent={accent}>
           <p className="text-lg text-white/65 leading-relaxed mb-10">{study.challenge.content}</p>
