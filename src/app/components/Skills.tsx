@@ -6,7 +6,7 @@ const principles = [
   { k: 'End-to-end', d: 'Full ownership from discovery and information architecture through a 40+ screen digital banking flow — solo, shipped, for a regulated financial institution.' },
 ];
 
-const tools = ['Figma', 'Adobe XD', 'Framer', 'ProtoPie', 'Adobe Creative Suite'];
+const tools = ['Figma', 'Adobe XD', 'Framer', 'Zeplin', 'Jira', 'Notion'];
 
 const expertise = [
   { title: 'UX & Product', description: 'User Research, User Flows, Information Architecture, Usability Testing, Product Strategy' },
