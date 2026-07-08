@@ -100,8 +100,7 @@ Arabic (Native) · French (Fluent) · English (Professional)
         >
           <div className="lg:col-span-6 lg:col-start-7">
             <p className="text-xl md:text-2xl text-white/65 leading-relaxed">
-              I design <span className="text-white">SaaS, FinTech and AI products</span> end to end, turning
-              complex, regulated systems into interfaces people actually finish using.
+              I design <span className="text-white">fintech and enterprise products for regulated markets</span> — from a 40-screen digital banking flow to Arabic RTL systems few designers can execute. End-to-end, solo, shipped.
             </p>
             <button
               onClick={handleDownloadResume}
@@ -129,12 +128,12 @@ Arabic (Native) · French (Fluent) · English (Professional)
             <p className="mono-label text-white/35 mb-2">Status</p>
             <p className="flex items-center gap-2 text-white/80">
               <span className="w-2 h-2 rounded-full animate-pulse" style={{ backgroundColor: 'var(--accent-brand)' }} />
-              Available for 2026
+              Open to select engagements
             </p>
           </div>
           <div className="hidden md:block">
             <p className="mono-label text-white/35 mb-2">Experience</p>
-            <p className="text-white/80">5 years</p>
+            <p className="text-white/80">5+ years</p>
           </div>
         </div>
       </motion.div>

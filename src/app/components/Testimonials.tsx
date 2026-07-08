@@ -2,22 +2,10 @@ import { motion } from 'motion/react';
 
 const testimonials = [
   {
-    quote: "Ayoub's design work transformed our platform completely. His attention to detail and user-centric approach resulted in a 94% satisfaction rate from our users. He's a true design leader.",
-    author: 'Sarah C.',
-    role: 'Product Manager',
-    company: "OPALO'Labs",
-  },
-  {
-    quote: "Working with Ayoub was exceptional. He not only delivered beautiful designs but also deeply understood our business goals. The NordWave platform exceeded all our expectations.",
+    quote: "Ayoub understood our business constraints before he touched a single screen. The NordWave platform shipped exactly the way we needed it to.",
     author: 'Moatez O.',
     role: 'Solo entrepreneur',
     company: 'NordWave Financial',
-  },
-  {
-    quote: "Ayoub has an incredible ability to simplify complex problems. His work on AD Forge helped us reduce campaign creation time by 18 hours while improving engagement rates significantly.",
-    author: 'Yacine L.',
-    role: 'Marketing Director',
-    company: 'AD Forge Inc',
   },
 ];
 

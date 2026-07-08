@@ -1,9 +1,9 @@
 import { motion } from 'motion/react';
 
 const principles = [
-  { k: 'Research-led', d: 'Decisions trace back to real user behaviour and business context, not assumptions or trends.' },
-  { k: 'System-driven', d: 'Scalable design systems and tokens that keep complex products consistent as they grow.' },
-  { k: 'End-to-end', d: 'Ownership from discovery and information architecture through polished UI and developer handoff.' },
+  { k: 'Research-led', d: 'Decisions trace back to real user behaviour and business context — not assumptions or trends.' },
+  { k: 'System-driven', d: 'Built a modular design system with tokens for Neosys, replacing a decade-old legacy interface without breaking a single production flow.' },
+  { k: 'End-to-end', d: 'Full ownership from discovery and information architecture through a 40+ screen digital banking flow — solo, shipped, for a regulated financial institution.' },
 ];
 
 const tools = ['Figma', 'Adobe XD', 'Framer', 'ProtoPie', 'Adobe Creative Suite'];
