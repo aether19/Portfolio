@@ -4,7 +4,7 @@ import adForgeImg from '../../imports/Mockup_18.png';
 import nordwaveImg from '../../imports/Mockup_21.png';
 import opaloImg from 'figma:asset/47dae10299943ce999caa4e13ff7f2fe75dacdad.png';
 import axiomImg from '../../imports/Mockup_23.png';
-import shreddyImg from '../../imports/Rustic_Flat_Lay_iPhone_15_Pro_Mockup___Green_Screen_with_Headphones___Coffee.png';
+const shreddyImg = 'https://cdn.builder.io/api/v1/image/assets%2F256e4933475b4e70b4bdbc906fdb0009%2Fcf1f1e45cccd4c86883c08262686e018?format=webp&width=800&height=1200';
 import wondercatImg from '../../imports/Laptop_and_Phone_Desk_Mockup.png';
 import seaGamesImg from 'figma:asset/d87944b23f362f0a69082de28adf4e5354ce308b.png';
 import neosysImg from '../../imports/Mockup_26-1.png';
