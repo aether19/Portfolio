@@ -3,7 +3,6 @@ import { Hero } from './components/Hero';
 import { Skills } from './components/Skills';
 import { Projects } from './components/Projects';
 import { CaseStudy } from './components/CaseStudy';
-import { Testimonials } from './components/Testimonials';
 import { Footer } from './components/Footer';
 import { Navigation } from './components/Navigation';
 import { ScrollProgress } from './components/ScrollProgress';
@@ -53,7 +52,6 @@ export default function App() {
       <Hero />
       <Skills />
       <Projects onSelectProject={setSelectedProject} />
-      <Testimonials />
       <Footer />
     </>
   );
