@@ -15,8 +15,9 @@ import shreddyImg from "../../imports/Rustic_Flat_Lay_iPhone_15_Pro_Mockup___Gre
 import wondercatImg from "../../imports/Laptop_and_Phone_Desk_Mockup.png";
 import seaGamesImg from "figma:asset/d87944b23f362f0a69082de28adf4e5354ce308b.png";
 import neosysImg from "../../imports/Mockup_26-1.png";
-import neosysArabicImg from "https://cdn.builder.io/api/v1/image/assets%2F256e4933475b4e70b4bdbc906fdb0009%2F39aa6c93cb094b2f997d4fd19706ac4e?format=webp&width=800&height=1200";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
+
+const neosysArabicImg = "https://cdn.builder.io/api/v1/image/assets%2F256e4933475b4e70b4bdbc906fdb0009%2F39aa6c93cb094b2f997d4fd19706ac4e?format=webp&width=800&height=1200";
 
 interface CaseStudyProps {
   projectId: string;
