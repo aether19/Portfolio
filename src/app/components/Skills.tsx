@@ -14,7 +14,7 @@ const expertise = [
   { title: 'UI & Interaction', description: 'UI Design, Interaction Design, Prototyping, Mobile & Web Design' },
   { title: 'Specialization', description: 'Arabic RTL/LTR, Bilingual UX, Fintech UX, Government Systems' },
   { title: 'Workflow', description: 'Agile/Scrum, Developer Handoff, Design QA' },
-  { title: 'Tools', description: 'Figma, Adobe XD, Framer, ProtoPie, Adobe Creative Suite' },
+  { title: 'Tools', description: 'Figma, Adobe XD, Framer, Zeplin, Jira, Notion' },
 ];
 
 export function Skills() {
@@ -24,7 +24,7 @@ export function Skills() {
         <div className="brand-glow alt w-[40vw] h-[40vw] -top-[10vw] right-[-8vw]" />
         <p className="eyebrow mono-label text-white/50 mb-10">Approach</p>
         <motion.h2 initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-100px' }} transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }} className="relative text-4xl md:text-6xl lg:text-7xl leading-[1.05] tracking-tight text-white/30 max-w-[18ch]">
-          I turn <span className="text-white">complex, regulated products</span> into interfaces people <span className="text-accent">actually finish using.</span>
+          How I <span className="text-white">operate</span> on every <span className="text-accent">project.</span>
         </motion.h2>
         <div className="relative grid md:grid-cols-3 gap-px bg-[var(--hairline)] rounded-2xl overflow-hidden border border-[var(--hairline)] mt-20">
           {principles.map((pr, i) => (

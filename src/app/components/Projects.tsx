@@ -80,28 +80,6 @@ const projects = [
     tags: ['Mobile Design', 'Health & Fitness', 'AI'],
     behance: 'https://www.behance.net/gallery/242477061/Shreddy-Redesign-concept',
   },
-  {
-    id: 'sea-games',
-    title: 'SEA GAMES 33 - 2025 EDITION',
-    subtitle: 'Southeast Asian Games Official Tournament Website',
-    description: 'Designed an immersive sports tournament website celebrating regional excellence with real-time fixtures, interactive features, and motivational storytelling.',
-    image: seaGamesImg,
-    year: '2026',
-    role: 'UI/UX Product Designer',
-    tags: ['Web Design', 'Sports', 'Landing Page'],
-    behance: 'https://www.behance.net/gallery/245722819/SEA-GAMES-33-CASE-STUDY',
-  },
-  {
-    id: 'axiom',
-    title: 'AXIOM',
-    subtitle: 'Climate-Responsive Architecture Website',
-    description: 'Conceptualized a sophisticated architecture website emphasizing climate-responsive design with immersive storytelling and modern UI.',
-    image: axiomImg,
-    year: '2026',
-    role: 'UI/UX Product Designer',
-    tags: ['Web Design', 'Architecture', 'Sustainability'],
-    behance: 'https://www.behance.net/gallery/241425181/AXIOM-ResearchDriven-Architecture-Website-Concept',
-  },
 ];
 
 export function Projects({ onSelectProject }: ProjectsProps) {
