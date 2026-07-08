@@ -13,7 +13,7 @@ export function Footer() {
           transition={{ duration: 0.8 }}
           className="eyebrow mono-label text-white/50 mb-10"
         >
-          Available for 2026
+          Contact
         </motion.p>
 
         <a href="mailto:benhamouche.ayoub11@gmail.com" className="group block">
@@ -22,18 +22,9 @@ export function Footer() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-            className="display text-[13vw] md:text-[11vw] lg:text-[9vw] text-white/40 group-hover:text-white transition-colors duration-500"
-          >
-            Let's work
-          </motion.h2>
-          <motion.h2
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.9, delay: 0.05, ease: [0.16, 1, 0.3, 1] }}
             className="display text-[13vw] md:text-[11vw] lg:text-[9vw] text-white flex items-center gap-4"
           >
-            together
+            Get in touch
             <span className="flex items-center justify-center w-[8vw] h-[8vw] max-w-24 max-h-24 rounded-full border border-[var(--hairline)] transition-all duration-500 group-hover:bg-[var(--accent-brand)] group-hover:border-transparent group-hover:rotate-45">
               <ArrowUpRight className="w-[3vw] h-[3vw] max-w-10 max-h-10" />
             </span>
